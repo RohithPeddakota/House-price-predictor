@@ -73,3 +73,4 @@ python predict.py --location "Whitefield" --sqft 1500 --bath 3 --bhk 3 --area_ty
  Estimated Price: 126.06 Lakhs (Approx. Rs. 12,605,644.08)
 ==============================================
 ```
+<img width="6000" height="1800" alt="evaluation_plots" src="https://github.com/user-attachments/assets/18800546-2ec6-4603-a15e-8f776582deab" />
